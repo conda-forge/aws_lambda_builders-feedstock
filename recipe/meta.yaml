@@ -1,5 +1,5 @@
 {% set name = "aws_lambda_builders" %}
-{% set version = "1.71.0" %}
+{% set version = "1.72.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d904e1a21c172398eba74d15a9723273751d975fd5a83b36112f0a47f60cf275
+  sha256: 3ffd826f7f9c665e3aaa887ce445a35fd30bedf8d5e60c3013477852c8595339
 
 build:
   noarch: python
